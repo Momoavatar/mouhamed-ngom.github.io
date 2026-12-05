@@ -3,17 +3,18 @@
    VARIABLES ET CONFIGURATION
 ========================= */
 
+
 :root {
-    --primary: #17243a;
-    --primary-light: #223752;
+    --primary: #ffffff;
+    --primary-light: #e5e5e5;
     --accent: #c49a55;
     --accent-light: #e2c18c;
 
-    --background: #f8f9fb;
-    --white: #ffffff;
-    --text: #263449;
-    --muted: #697586;
-    --border: #e6e9ef;
+    --background: #0b0b0d;
+    --white: #141416;
+    --text: #e5e5e5;
+    --muted: #a1a1aa;
+    --border: #29292d;
 
     --font-main: 'DM Sans', sans-serif;
     --font-heading: 'Playfair Display', serif;
@@ -804,4 +805,186 @@ button:focus-visible {
         animation-duration: 0.01ms !important;
     }
 }
+
+
+/* =========================
+   THEME SOMBRE
+========================= */
+
+body {
+    background: #0b0b0d;
+    color: #e5e5e5;
+}
+
+/* Navigation */
+
+.header {
+    background: rgba(11, 11, 13, 0.95);
+    border-bottom: 1px solid #29292d;
+}
+
+.logo,
+.nav-link {
+    color: #ffffff;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--accent);
+}
+
+.menu-toggle {
+    color: #ffffff;
+}
+
+/* Accueil */
+
+.hero {
+    background:
+        radial-gradient(circle at 80% 25%, #24201a 0, transparent 35%),
+        linear-gradient(135deg, #0b0b0d 0%, #141416 100%);
+}
+
+.hero h1,
+.hero h2 {
+    color: #ffffff;
+}
+
+.hero-description,
+.hero-location,
+.hero-bottom {
+    color: #a1a1aa;
+}
+
+.hero-tags span {
+    background: #1c1c20;
+    border: 1px solid #333338;
+    color: #e5e5e5;
+}
+
+.btn-outline {
+    border-color: #c49a55;
+    color: #e2c18c;
+}
+
+.btn-outline:hover {
+    background: #c49a55;
+    color: #0b0b0d;
+}
+
+/* Illustration */
+
+.visual-card {
+    background: #18181b;
+    border: 1px solid #333338;
+}
+
+.visual-top,
+.visual-bottom strong {
+    color: #ffffff;
+}
+
+.visual-bottom span {
+    color: #a1a1aa;
+}
+
+.visual-bottom {
+    border-color: #333338;
+}
+
+.orbit {
+    border-color: #3a3530;
+}
+
+.brain-icon {
+    background: #30271b;
+    color: #d4aa6c;
+}
+
+.floating-element {
+    background: #222225;
+    color: #ffffff;
+    border: 1px solid #39393d;
+}
+
+/* À propos */
+
+.about {
+    background: #111113;
+}
+
+.section-heading h2,
+.about-main h3 {
+    color: #ffffff;
+}
+
+.section-heading p,
+.about-main p {
+    color: #b0b0b8;
+}
+
+.about-main strong {
+    color: #e2c18c;
+}
+
+.info-card {
+    background: #1a1a1d;
+    border-color: #333338;
+}
+
+.info-card strong {
+    color: #ffffff;
+}
+
+.info-card span,
+.info-card small {
+    color: #a1a1aa;
+}
+
+.about-quote {
+    background: #1a1a1d;
+}
+
+.about-quote p {
+    color: #ffffff;
+}
+
+/* Sections suivantes */
+
+.next-section {
+    background: #0b0b0d;
+}
+
+.next-section.alternate {
+    background: #141416;
+}
+
+.next-section h2 {
+    color: #ffffff;
+}
+
+.next-section p {
+    color: #a1a1aa;
+}
+
+/* Footer */
+
+.footer {
+    background: #080809;
+    border-top: 1px solid #29292d;
+}
+
+/* Menu mobile */
+
+@media (max-width: 800px) {
+    .nav-links {
+        background: #141416;
+        border-bottom: 1px solid #333338;
+    }
+
+    .nav-link {
+        color: #ffffff;
+    }
+}
+
 
