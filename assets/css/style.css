@@ -1520,3 +1520,7 @@ body:has(.project-dialog[open]) { overflow: hidden; }
     font-size: 32px;
 }
 
+/* Affichage des rubriques actives */
+article.active {
+    display: block;
+}
