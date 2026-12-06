@@ -1460,3 +1460,104 @@ body:has(.project-dialog[open]) { overflow: hidden; }
   .slide { flex-basis: 33.333%; }
   .slide[aria-hidden="true"] { display: none; }
 }
+
+
+/* =========================================
+   ADAPTATION AU PORTFOLIO DE MOUHAMED NGOM
+========================================= */
+
+/* Identité dans le sidebar */
+.sidebar-title h1 {
+    color: var(--white-2);
+    font-size: var(--fs-3);
+    font-weight: var(--fw-600);
+    margin-bottom: 10px;
+}
+
+.sidebar-title p {
+    color: var(--white-1);
+    background: var(--onyx);
+    font-size: var(--fs-8);
+    font-weight: var(--fw-300);
+    padding: 5px 12px;
+    border-radius: 8px;
+    line-height: 1.5;
+}
+
+/* Bouton d'affichage des coordonnées */
+.sidebar-toggle {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    color: var(--orange-yellow-crayola);
+    background: var(--border-gradient-onyx);
+    padding: 10px;
+    border-radius: 0 15px;
+    font-size: var(--fs-8);
+    box-shadow: var(--shadow-2);
+    z-index: 2;
+}
+
+.sidebar-toggle:hover {
+    background: var(--bg-gradient-yellow-1);
+}
+
+/* Informations du sidebar */
+.sidebar-details {
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition-2);
+}
+
+.sidebar.active .sidebar-details {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Liste des coordonnées */
+.contact-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+/* Titres */
+.article-title,
+.section-title,
+.service-item-title {
+    color: var(--white-2);
+}
+
+.section-title {
+    font-size: var(--fs-2);
+    font-weight: var(--fw-600);
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+/* Icônes des domaines d'expertise */
+.service-icon-box ion-icon {
+    color: var(--orange-yellow-crayola);
+    font-size: 32px;
+}
+
+/* Affichage sur écran large */
+@media (min-width: 580px) {
+    .sidebar-toggle {
+        top: -30px;
+        right: -30px;
+        padding: 10px 15px;
+    }
+}
+
+@media (min-width: 1250px) {
+    .sidebar-details {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .sidebar-toggle {
+        display: none;
+    }
+}
+
