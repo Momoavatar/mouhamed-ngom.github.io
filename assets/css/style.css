@@ -1484,27 +1484,14 @@ body:has(.project-dialog[open]) { overflow: hidden; }
     line-height: 1.5;
 }
 
-/* Bouton d'affichage des coordonnées */
-.sidebar-toggle {
-    position: absolute;
-    top: -15px;
-    right: -15px;
-    color: var(--orange-yellow-crayola);
-    background: var(--border-gradient-onyx);
-    padding: 10px;
-    border-radius: 0 15px;
-    font-size: var(--fs-8);
-    box-shadow: var(--shadow-2);
-    z-index: 2;
-}
-
-/* Informations du sidebar */
+/* Informations du sidebar : toujours visibles */
 .sidebar-details {
-    display: none;
+    display: block;
 }
 
-.sidebar.active .sidebar-details {
-    display: block;
+/* Aucun bouton pour masquer le sidebar */
+.sidebar-toggle {
+    display: none;
 }
 
 /* Liste des coordonnées */
@@ -1531,25 +1518,5 @@ body:has(.project-dialog[open]) { overflow: hidden; }
 .service-icon-box ion-icon {
     color: var(--orange-yellow-crayola);
     font-size: 32px;
-}
-
-/* Affichage sur écran intermédiaire */
-@media (min-width: 580px) {
-    .sidebar-toggle {
-        top: -30px;
-        right: -30px;
-        padding: 10px 15px;
-    }
-}
-
-/* Affichage sur grand écran */
-@media (min-width: 1250px) {
-    .sidebar-details {
-        display: block;
-    }
-
-    .sidebar-toggle {
-        display: none;
-    }
 }
 
