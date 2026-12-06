@@ -45,3 +45,61 @@ navigationLinks.forEach((link) => {
   });
 });
 
+
+// ========================================
+// FORMULAIRE DE CONTACT
+// ========================================
+
+const contactForm = document.querySelector("[data-form]");
+
+if (contactForm) {
+  const formInputs = contactForm.querySelectorAll("[data-form-input]");
+  const statusMessage = contactForm.querySelector("[data-form-status]");
+  const emailDraft = contactForm.querySelector("[data-email-draft]");
+
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    // Vérifier les champs obligatoires
+    if (!contactForm.reportValidity()) {
+      return;
+    }
+
+    const fullname = contactForm.elements.fullname.value.trim();
+    const email = contactForm.elements.email.value.trim();
+    const subject = contactForm.elements.subject.value.trim();
+    const message = contactForm.elements.message.value.trim();
+
+    // Vérifier que les champs ne sont pas vides
+    if (!fullname || !email || !subject || !message) {
+      statusMessage.textContent =
+        "Veuillez remplir tous les champs du formulaire.";
+      return;
+    }
+
+    // Construire le contenu du message
+    const emailBody = [
+      "Nom : " + fullname,
+      "Adresse e-mail : " + email,
+      "",
+      "Message :",
+      message
+    ].join("\n");
+
+    // Préparer le lien mailto
+    const mailtoLink =
+      "mailto:ngommouhamed718@gmail.com" +
+      "?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(emailBody);
+
+    // Afficher le lien de préparation de l'e-mail
+    emailDraft.href = mailtoLink;
+    emailDraft.hidden = false;
+
+    statusMessage.textContent =
+      "Votre message est prêt. Cliquez sur « Ouvrir mon application e-mail » pour l'envoyer.";
+
+    // Ouvrir l'application de messagerie
+    window.location.href = mailtoLink;
+  });
+}
