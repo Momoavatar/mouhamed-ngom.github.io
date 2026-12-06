@@ -1498,20 +1498,13 @@ body:has(.project-dialog[open]) { overflow: hidden; }
     z-index: 2;
 }
 
-.sidebar-toggle:hover {
-    background: var(--bg-gradient-yellow-1);
-}
-
 /* Informations du sidebar */
 .sidebar-details {
-    opacity: 0;
-    visibility: hidden;
-    transition: var(--transition-2);
+    display: none;
 }
 
 .sidebar.active .sidebar-details {
-    opacity: 1;
-    visibility: visible;
+    display: block;
 }
 
 /* Liste des coordonnées */
@@ -1532,7 +1525,6 @@ body:has(.project-dialog[open]) { overflow: hidden; }
     font-size: var(--fs-2);
     font-weight: var(--fw-600);
     margin-bottom: 20px;
-    text-transform: capitalize;
 }
 
 /* Icônes des domaines d'expertise */
@@ -1541,7 +1533,7 @@ body:has(.project-dialog[open]) { overflow: hidden; }
     font-size: 32px;
 }
 
-/* Affichage sur écran large */
+/* Affichage sur écran intermédiaire */
 @media (min-width: 580px) {
     .sidebar-toggle {
         top: -30px;
@@ -1550,10 +1542,10 @@ body:has(.project-dialog[open]) { overflow: hidden; }
     }
 }
 
+/* Affichage sur grand écran */
 @media (min-width: 1250px) {
     .sidebar-details {
-        opacity: 1;
-        visibility: visible;
+        display: block;
     }
 
     .sidebar-toggle {
