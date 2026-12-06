@@ -1524,3 +1524,67 @@ body:has(.project-dialog[open]) { overflow: hidden; }
 article.active {
     display: block;
 }
+
+
+/* =========================================
+   RUBRIQUE CONTACT
+========================================= */
+
+.contact-form {
+    margin-top: 10px;
+}
+
+.contact-help {
+    max-width: 750px;
+    margin-bottom: 25px;
+    color: var(--light-gray);
+    line-height: 1.8;
+}
+
+.contact-help a {
+    color: var(--orange-yellow-crayola);
+    transition: var(--transition-1);
+}
+
+.contact-help a:hover {
+    color: var(--vegas-gold);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-wrapper {
+    margin-bottom: 0;
+}
+
+.form-input {
+    background: var(--eerie-black-1);
+    transition: border-color var(--transition-1);
+}
+
+textarea.form-input {
+    min-height: 160px;
+    margin-bottom: 0;
+}
+
+.form-btn {
+    align-self: flex-end;
+    width: auto;
+    min-width: 180px;
+}
+
+.form-btn span {
+    display: inline;
+}
+
+[data-form-status]:empty {
+    display: none;
+}
+
+[data-email-draft] {
+    align-self: flex-end;
+    width: auto;
+}
