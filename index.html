@@ -506,6 +506,7 @@
 
             
             <!-- PORTFOLIO -->
+            
             <article class="portfolio" data-page="portfolio">
             
               <header>
@@ -514,98 +515,138 @@
                 </h2>
               </header>
             
-              <!-- Filtres -->
+              <!-- Filtres des projets -->
               <ul class="project-filters">
                 <li>
-                  <button class="project-filter-btn active"
-                          type="button"
-                          data-project-filter="all">
+                  <button
+                    class="project-filter-btn active"
+                    type="button"
+                    data-project-filter="all">
                     Tout
                   </button>
                 </li>
             
                 <li>
-                  <button class="project-filter-btn"
-                          type="button"
-                          data-project-filter="professionnel">
+                  <button
+                    class="project-filter-btn"
+                    type="button"
+                    data-project-filter="professionnel">
                     Professionnel
                   </button>
                 </li>
             
                 <li>
-                  <button class="project-filter-btn"
-                          type="button"
-                          data-project-filter="academique">
+                  <button
+                    class="project-filter-btn"
+                    type="button"
+                    data-project-filter="academique">
                     Académique
                   </button>
                 </li>
               </ul>
             
-              <!-- Cartes des projets -->
+              <!-- Liste des projets -->
               <div class="project-list">
             
-                <!-- Projet 1 : DME intelligent -->
-                <a href="https://github.com/Momoavatar/Dossier-Medical-electronique-intelligent-ia"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="project-card"
-                   data-project-category="professionnel">
+                <!-- Projet DME -->
+                <a
+                  href="https://github.com/Momoavatar/Dossier-Medical-electronique-intelligent-ia"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-card"
+                  data-project-category="professionnel">
+            
+                  <div class="project-card-image">
+                    <img
+                      src="assets/images/dme.jpg"
+                      alt="Plateforme de dossier médical électronique intelligent">
+                  </div>
             
                   <div class="project-card-content">
-                    <span class="project-category">Professionnel</span>
-                    <h3>Dossier médical électronique intelligent</h3>
-                    <p>
+                    <h3 class="project-card-title">
+                      Dossier Médical Électronique Intelligent
+                    </h3>
+            
+                    <p class="project-card-description">
                       Conception et développement d'une plateforme de gestion
                       des dossiers médicaux électroniques intégrant un modèle
-                      de classification des constantes vitales et une assistance
-                      intelligente basée sur les LLM et MCP.
+                      de classification des constantes vitales et un assistant
+                      intelligent basé sur les LLM et le protocole MCP.
                     </p>
-                    <span class="project-github">Voir le projet sur GitHub ↗</span>
+            
+                    <span class="project-card-category">
+                      Professionnel
+                    </span>
                   </div>
                 </a>
             
-                <!-- Projet 2 : Détection d'objets -->
-                <a href="https://github.com/Momoavatar/Detection-objets-YOLOv8-DETR-test-de-robustesse"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="project-card"
-                   data-project-category="academique">
+                <!-- Projet Détection d'objets -->
+                <a
+                  href="https://github.com/Momoavatar/Detection-objets-YOLOv8-DETR-test-de-robustesse"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-card"
+                  data-project-category="academique">
+            
+                  <div class="project-card-image">
+                    <img
+                      src="assets/images/detection.jpg"
+                      alt="Projet de détection d'objets avec YOLOv8 et DETR">
+                  </div>
             
                   <div class="project-card-content">
-                    <span class="project-category">Académique</span>
-                    <h3>Détection d'objets et tests de robustesse</h3>
-                    <p>
-                      Étude comparative des architectures YOLOv8 et DETR
-                      pour la détection d'objets, avec évaluation des performances
-                      et analyse de la robustesse face aux perturbations adversariales.
+                    <h3 class="project-card-title">
+                      Détection d'objets avec YOLOv8 et DETR
+                    </h3>
+            
+                    <p class="project-card-description">
+                      Développement et comparaison de modèles de détection
+                      d'objets basés sur YOLOv8 et DETR, avec évaluation
+                      des performances et étude de la robustesse face
+                      aux perturbations adversariales FGSM.
                     </p>
-                    <span class="project-github">Voir le projet sur GitHub ↗</span>
+            
+                    <span class="project-card-category">
+                      Académique
+                    </span>
                   </div>
                 </a>
             
-                <!-- Projet 3 : RAG Telecom -->
-                <a href="https://github.com/Momoavatar/RAG_Telecom"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="project-card"
-                   data-project-category="academique">
+                <!-- Projet RAG Telecom -->
+                <a
+                  href="https://github.com/Momoavatar/RAG_Telecom"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-card"
+                  data-project-category="academique">
+            
+                  <div class="project-card-image">
+                    <img
+                      src="assets/images/rag.png"
+                      alt="Projet RAG Telecom">
+                  </div>
             
                   <div class="project-card-content">
-                    <span class="project-category">Académique</span>
-                    <h3>RAG Telecom</h3>
-                    <p>
-                      Développement d'un système de génération augmentée par
-                      récupération (RAG) appliqué au domaine des télécommunications,
-                      avec exploitation de modèles de langage et évaluation
-                      des réponses générées.
+                    <h3 class="project-card-title">
+                      RAG et modèles de langage pour les télécommunications
+                    </h3>
+            
+                    <p class="project-card-description">
+                      Mise en œuvre d'une approche de génération augmentée
+                      par récupération (RAG) et expérimentation autour
+                      du fine-tuning de modèles de langage sur des données
+                      techniques issues du domaine des télécommunications.
                     </p>
-                    <span class="project-github">Voir le projet sur GitHub ↗</span>
+            
+                    <span class="project-card-category">
+                      Académique
+                    </span>
                   </div>
                 </a>
             
               </div>
-            
             </article>
+
             <!-- FIN PORTFOLIO -->
 
             
