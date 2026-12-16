@@ -102,4 +102,40 @@ if (contactForm) {
     // Ouvrir l'application de messagerie
     window.location.href = mailtoLink;
   });
+
+  // ========================================
+// FILTRAGE DES PROJETS DU PORTFOLIO
+// ========================================
+
+const projectFilters = document.querySelectorAll("[data-project-filter]");
+const projectCards = document.querySelectorAll("[data-project-category]");
+
+projectFilters.forEach((filter) => {
+  filter.addEventListener("click", () => {
+
+    const selectedCategory = filter.dataset.projectFilter;
+
+    // Actualiser le bouton actif
+    projectFilters.forEach((button) => {
+      button.classList.remove("active");
+    });
+
+    filter.classList.add("active");
+
+    // Afficher les projets correspondants
+    projectCards.forEach((card) => {
+      const projectCategory = card.dataset.projectCategory;
+
+      if (
+        selectedCategory === "all" ||
+        selectedCategory === projectCategory
+      ) {
+        card.style.display = "";
+      } else {
+        card.style.display = "none";
+      }
+    });
+
+  });
+});
 }
