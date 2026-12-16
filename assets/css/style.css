@@ -1588,3 +1588,132 @@ textarea.form-input {
     align-self: flex-end;
     width: auto;
 }
+
+
+/* ========================================
+   PORTFOLIO - CARTES DES PROJETS
+======================================== */
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 30px;
+  padding-left: 5px;
+}
+
+.project-filter-btn {
+  color: var(--light-gray);
+  font-size: var(--fs-5);
+  font-weight: var(--fw-400);
+  transition: var(--transition-1);
+}
+
+.project-filter-btn:hover,
+.project-filter-btn.active {
+  color: var(--orange-yellow-crayola);
+}
+
+/* Grille des projets */
+.project-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  margin-bottom: 10px;
+}
+
+/* Carte entière cliquable */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--eerie-black-1);
+  border: 1px solid var(--jet);
+  border-radius: 16px;
+  box-shadow: var(--shadow-2);
+  transition:
+    transform var(--transition-1),
+    border-color var(--transition-1);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--vegas-gold);
+}
+
+/* Image */
+.project-card-image {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  background: var(--onyx);
+}
+
+.project-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-1);
+}
+
+.project-card:hover .project-card-image img {
+  transform: scale(1.05);
+}
+
+/* Contenu */
+.project-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+}
+
+.project-card-title {
+  color: var(--white-2);
+  font-size: var(--fs-4);
+  font-weight: var(--fw-600);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+/* Description en blanc */
+.project-card-description {
+  color: var(--white-1);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-300);
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* Catégorie */
+.project-card-category {
+  display: inline-block;
+  width: fit-content;
+  margin-top: auto;
+  padding: 5px 12px;
+  border-radius: 7px;
+  background: var(--onyx);
+  color: var(--orange-yellow-crayola);
+  font-size: var(--fs-7);
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .project-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .project-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-card-image {
+    height: 200px;
+  }
+}
+
